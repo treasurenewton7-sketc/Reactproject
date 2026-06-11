@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/Reactproject/static/css/main.d6716757.css",
+    "main.js": "/Reactproject/static/js/main.0cfc9e72.js",
+    "static/media/video2.mp4": "/Reactproject/static/media/video2.7f376b3d6eea0af032f9.mp4",
+    "static/media/video.mp4": "/Reactproject/static/media/video.4efcbe278d8d061270ed.mp4",
+    "static/media/Angkor Wat.jpg": "/Reactproject/static/media/Angkor Wat.cfe10410423abd51a537.jpg",
+    "static/media/Bora Bora.jpg": "/Reactproject/static/media/Bora Bora.9873b4478e338cd1c116.jpg",
+    "static/media/Machu Picchu.jpg": "/Reactproject/static/media/Machu Picchu.2e47c862eb08b1c2f634.jpg",
+    "static/media/Boli Island.jpg": "/Reactproject/static/media/Boli Island.b17c7842d115f370ae06.jpg",
+    "static/media/Cappadocia.jpg": "/Reactproject/static/media/Cappadocia.f552342a84121e56de44.jpg",
+    "static/media/Cinque Terre.jpg": "/Reactproject/static/media/Cinque Terre.feebb70f78a3a478f12b.jpg",
+    "static/media/Guanajuato.jpg": "/Reactproject/static/media/Guanajuato.d45d65246364031d052f.jpg",
+    "static/media/Taj Mahal.jpg": "/Reactproject/static/media/Taj Mahal.3fab77dc90aa032c420d.jpg",
+    "static/media/Great Barrier reef.jpg": "/Reactproject/static/media/Great Barrier reef.57aee5987c821e5cccc9.jpg",
+    "index.html": "/Reactproject/index.html",
+    "main.d6716757.css.map": "/Reactproject/static/css/main.d6716757.css.map",
+    "main.0cfc9e72.js.map": "/Reactproject/static/js/main.0cfc9e72.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d6716757.css",
+    "static/js/main.0cfc9e72.js"
+  ]
+}
